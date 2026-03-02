@@ -1,0 +1,3 @@
+[submodule "extern/IsaacLab"]
+	path = extern/IsaacLab
+	url = https://github.com/isaac-sim/IsaacLab.git
